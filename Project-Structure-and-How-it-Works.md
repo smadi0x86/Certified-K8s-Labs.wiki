@@ -1,7 +1,7 @@
 The SRE Learning Platform consists of several key components, each playing a vital role in providing a comprehensive learning experience. Here's an overview of the main directories and their purposes:
 
 1. **tasks Folder**
-   - Contains the labs and mock exams for different certifications (CKA, CKS, CKAD, EKS, LFCS).
+   - Contains the labs and mock exams for different certifications (CKA, CKS, CKAD, LFCS) and AWS EKS Learning.
    - Organized by certification and task type (labs or mock exams).
 
 2. **terraform Folder**
