@@ -1,5 +1,3 @@
-## Explanation of Components
-
 The SRE Learning Platform consists of several key components, each playing a vital role in providing a comprehensive learning experience. Here's an overview of the main directories and their purposes:
 
 1. **tasks Folder**
