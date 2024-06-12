@@ -1,5 +1,3 @@
-# Introduction
-
 The SRE Learning Platform is an open-source project designed to help IT engineers prepare for various certifications, including:
 
 * CKA (Certified Kubernetes Administrator)
